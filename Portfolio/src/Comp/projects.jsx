@@ -5,18 +5,37 @@ import { IoMdArrowForward } from 'react-icons/io';
 
 const projects = [
   {
-    tag: '01 — Brand Website',
+    tag: '01 — School Website',
+    title: 'God the Pacesetter Group of Schools',
+    desc: 'A responsive school website sharing information about the school, its campuses, academics, admissions, history, and gallery, with contact forms and campus directions.',
+    stack: [
+      'React',
+      'JavaScript',
+      'Vite',
+      'Tailwind CSS',
+      'TypeScript',
+      'Node.js',
+      'Express',
+    ],
+    img: '/images/pacesetter.png',
+    livelink: '',
+    gitlink: '',
+    reverse: false,
+    status: 'ongoing',
+  },
+  {
+    tag: '02 — Brand Website',
     title: 'Grandeur’s Treats & Beads',
     desc: 'A responsive brand website showcasing cakes, food trays, catering services, and handmade beadwork, with product galleries and direct WhatsApp ordering.',
     stack: ['React', 'TypeScript', 'Vite', 'CSS3'],
     img: '/images/Grandeur.png',
     livelink: 'https://grandeurs.vercel.app',
     gitlink: 'https://github.com/Advantage6dev/Grandeur-V2',
-    reverse: false,
+    reverse: true,
     status: 'completed',
   },
   {
-    tag: '02 — AI Assistant',
+    tag: '03 — AI Assistant',
     title: 'Grandeur Reply Assistant',
     desc: 'An AI-powered personal assistant built with an agent-based architecture, using Ollama and Gemma to enable local AI inference and intelligent task handling.',
     stack: [
@@ -31,18 +50,18 @@ const projects = [
     img: '/images/assistant-reply.png',
     livelink: '',
     gitlink: '',
-    reverse: true,
+    reverse: false,
     status: 'ongoing',
   },
   {
-    tag: '03 — Portfolio',
+    tag: '04 — Portfolio',
     title: 'A Professional Portfolio',
     desc: 'A modern developer portfolio built to showcase my work, skills, and services through a clean, responsive, and interactive experience.',
     stack: ['React.js', 'TailwindCSS', 'Framer-Motion', 'VITE'],
     img: '/images/portfolio.png',
     livelink: 'https://www.ojekunledavidjoy.xyz/',
     gitlink: 'https://github.com/Advantage6dev/Professional-Portfolio',
-    reverse: false,
+    reverse: true,
     status: 'completed',
   },
   // {
@@ -57,7 +76,7 @@ const projects = [
   //   status: 'completed',
   // },
   {
-    tag: '04 — Fitness Tracker',
+    tag: '05 — Fitness Tracker Website',
     title: 'Mapty App',
     desc: 'A location-based workout tracker for logging running and cycling activities on an interactive map, with persistent workout data stored in the browser.',
     stack: [
@@ -71,20 +90,20 @@ const projects = [
     img: '/images/Mapty.png',
     livelink: 'https://mapty-nu-steel.vercel.app/',
     gitlink: 'https://github.com/Advantage6dev/Mapty',
-    reverse: true,
-    status: 'completed',
-  },
-  {
-    tag: '05 — E-commerce',
-    title: 'Sneakers E-commerce',
-    desc: 'A responsive sneaker shopping interface built from a design challenge on Frontend Mentor. I used this project to test my frontend development skills, translating a provided UI design into a functional, user-friendly shopping experience.',
-    stack: ['HTML5', 'CSS3', 'JavaScript'],
-    img: '/images/sneakers.jpg',
-    livelink: 'https://e-commerce-rho-ashen-63.vercel.app/',
-    gitlink: 'https://github.com/Advantage6dev/E-Commerce',
     reverse: false,
     status: 'completed',
   },
+  // {
+  //   tag: '06 — E-commerce',
+  //   title: 'Sneakers E-commerce',
+  //   desc: 'A responsive sneaker shopping interface built from a design challenge on Frontend Mentor. I used this project to test my frontend development skills, translating a provided UI design into a functional, user-friendly shopping experience.',
+  //   stack: ['HTML5', 'CSS3', 'JavaScript'],
+  //   img: '/images/sneakers.jpg',
+  //   livelink: 'https://e-commerce-rho-ashen-63.vercel.app/',
+  //   gitlink: 'https://github.com/Advantage6dev/E-Commerce',
+  //   reverse: true,
+  //   status: 'completed',
+  // },
 ];
 
 const ProjectCard = ({ p }) => {
