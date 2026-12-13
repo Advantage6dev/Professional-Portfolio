@@ -118,6 +118,8 @@ const stack_Text = [
   { name: 'TypeScript' },
   { name: 'React.js' },
   { name: 'Tailwind CSS' },
+  { name: 'Node.js' },
+  { name: 'Express' },
   { name: 'Figma' },
   { name: 'Framer' },
   { name: 'Git' },

@@ -111,7 +111,7 @@ const ProjectCard = ({ p }) => {
     <div className='grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-14 items-center py-10 sm:py-12'>
       {/* image */}
       <div
-        className={`relative w-full md:h-80 rounded border border-[var(--border)] overflow-hidden ${
+        className={`relative w-full min-h-40 h-full md:h-80 rounded border border-[var(--border)] overflow-hidden ${
           p.reverse ? 'md:order-2' : 'md:order-1'
         }`}
       >
